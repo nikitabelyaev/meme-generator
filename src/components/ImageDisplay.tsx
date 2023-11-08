@@ -73,42 +73,51 @@ function ImageDisplay() {
 
       <br />
 
-      {url && (
-        <div className={classes.memePreview} id="memePreview">
-          <div id="container">
-            {/* just try moving div up and down certain number of pixels, since now it goes outside of div */}
+      <div className={classes.memeContainer}>
+        {url && (
+          <div className={classes.memePreview} id="memePreview">
+            <div id="container">
+              <div className={classes.topText}>
+                <h1 style={textColor}>{topText}</h1>
+              </div>
 
-            <div className={classes.topText}>
-              <h1 style={textColor}>{topText}</h1>
-            </div>
+              <ReactPanZoom image={url} alt="your meme preview" />
 
-            <ReactPanZoom
-              image={url}
-              alt="your meme preview"
-            />
-
-            <div className={classes.bottomText}>
-              <h1 style={textColor}>{bottomText}</h1>
+              <div className={classes.bottomText}>
+                <h1 style={textColor}>{bottomText}</h1>
+              </div>
             </div>
           </div>
+        )}
+        {!url && <h2>Please provide url for your meme</h2>}
+
+        <div className={classes.controlsContainer}>
+          <div className={classes.controls}>
+            <input
+              value={topText}
+              id="top"
+              onChange={textHandler}
+              placeholder="Top Text"
+            ></input>
+
+            <br />
+
+            <input
+              value={bottomText}
+              id="bottom"
+              onChange={textHandler}
+              placeholder="Bottom Text"
+            ></input>
+          </div>
+
+          <div>
+            <HexColorPicker color={selectedColor} onChange={setSelectedColor} />
+          </div>
+
+          <div>
+            <button onClick={saveHandler}>Save the Meme</button>
+          </div>
         </div>
-      )}
-      {!url && <h2>Please provide url for your meme</h2>}
-
-      <div className={classes.controls}>
-        <label>Top Text</label>
-        <input value={topText} id="top" onChange={textHandler}></input>
-
-        <label>Bottom Text</label>
-        <input value={bottomText} id="bottom" onChange={textHandler}></input>
-      </div>
-
-      <div>
-        <HexColorPicker color={selectedColor} onChange={setSelectedColor} />
-      </div>
-
-      <div>
-        <button onClick={saveHandler}>Save the Meme</button>
       </div>
     </>
   );
