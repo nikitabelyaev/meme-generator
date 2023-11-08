@@ -1,0 +1,113 @@
+/* .image {
+} */
+
+div {
+  margin-bottom: 28px;
+}
+
+.form {
+  width: 80%;
+  margin: 2rem auto;
+}
+
+.form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.form input {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-size: 1.5rem;
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+}
+
+.form button {
+  font: inherit;
+  background-color: #ebb002;
+  border: 1px solid #ebb002;
+  color: #201d0f;
+  padding: 0.5rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* .memePreview { */
+
+/* img {
+        max-width: 50%;
+        max-height: 50%;
+        margin: 2rem auto;
+        padding: 0;
+
+    } */
+
+.memePreview {
+  border: 20px;
+  border-color: white;
+  text-wrap: wrap;
+  max-width: 50%;
+  max-height: 50%;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.meme {
+  border: 20px;
+  border-color: white;
+  text-wrap: wrap;
+  max-width: 100%;
+  max-height: 100%;
+  margin: auto;
+}
+
+.image {
+  max-width: 100%;
+  max-height: 100%;
+  /* max-width: 50%;
+        max-height: 50%; */
+  margin: auto;
+  padding: 0;
+}
+
+.controls {
+  margin-top: 50px;
+}
+
+.topText {
+  position: absolute;
+  /* top: 28%; */
+  top: 20px;
+  border: solid;
+  width: 100%;
+  z-index: 1000;
+}
+
+.bottomText {
+  position: absolute;
+  bottom: 150px;
+  /* bottom: 30%; */
+  border: solid;
+  width: 100%;
+}
+
+.textContainer {
+  position: absolute;
+  /* bottom: 200px; */
+  border: solid;
+  width: 100%;
+}
+
+.test {
+  img {
+    z-index: 1999;
+  }
+}
+
+/* } */
