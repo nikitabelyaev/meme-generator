@@ -82,18 +82,15 @@ div {
 
 .topText {
   position: absolute;
-  /* top: 28%; */
   top: 20px;
-  border: solid;
-  width: 100%;
+  right: 10%;
+  width: 80%;
   z-index: 1000;
 }
 
 .bottomText {
   position: absolute;
   bottom: 150px;
-  /* bottom: 30%; */
-  border: solid;
   width: 100%;
 }
 
@@ -101,7 +98,9 @@ div {
   position: absolute;
   /* bottom: 200px; */
   border: solid;
-  width: 100%;
+  /* width: 100%; */
+  right: 10%;
+  width: 80%;
 }
 
 .test {
