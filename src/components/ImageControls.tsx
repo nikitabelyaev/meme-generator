@@ -60,7 +60,7 @@ const ImageControls: React.FC<ImageControlsProps> = ({
       </div>
 
       <div>
-        <button onClick={saveHandler}>Save the Meme</button>
+        <button className={classes.saveButton} onClick={saveHandler}>Save the Meme</button>
       </div>
     </div>
   );

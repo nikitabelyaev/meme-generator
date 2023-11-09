@@ -9,10 +9,10 @@ const ImageSelector: React.FC<{ onSubmit: (url: string) => void }> = (
   const onSubmitHandler = async (event: React.FormEvent) => {
     event.preventDefault();
 
-    const source = urlInputRef.current?.value;
+    const source = urlInputRef.current?.value.trim();
 
-    if (source && source.trim().length > 0) {
-      const res = await fetch(urlInputRef.current?.value);
+    if (source && source.trim().length > 0 && source.startsWith("http") && (source.endsWith(".png") || source.endsWith(".jpeg")) ) {
+      const res = await fetch(source);
       const imageBlob = await res.blob();
       const imageObjectURL = URL.createObjectURL(imageBlob);
       props.onSubmit(imageObjectURL);
@@ -21,7 +21,7 @@ const ImageSelector: React.FC<{ onSubmit: (url: string) => void }> = (
 
   return (
     <form className={classes.form} onSubmit={onSubmitHandler}>
-      <label htmlFor="imageUrl">Image URL</label>
+      <label htmlFor="imageUrl">Image URL (.png or .jpeg)</label>
       <br />
       <input
         ref={urlInputRef}
