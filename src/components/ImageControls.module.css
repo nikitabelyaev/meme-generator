@@ -1,0 +1,12 @@
+
+.controls {
+    margin-top: 50px;
+  }
+
+.controlsContainer {
+    display: inline-block;
+    padding: 20px;  
+    vertical-align: top;
+    margin: 20px;
+  }
+
